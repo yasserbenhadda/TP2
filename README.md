@@ -55,7 +55,10 @@ Des tests unitaires sont inclus et peuvent être exécutés via Maven :
 mvn test
 ```
 
+
 ## Dépendances
 
 - spring-context : 6.1.2
 - junit : 4.13.2 (pour les tests)
+
+<img width="1919" height="1079" alt="tp2" src="https://github.com/user-attachments/assets/f0ddde18-34aa-489e-855c-65a0f352ef55" />
